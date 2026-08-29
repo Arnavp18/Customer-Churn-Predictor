@@ -1,0 +1,10 @@
+{
+  "total_customers": 7043,
+  "overall_churn_rate": 0.2653698707936959,
+  "high_risk_customers": 1374,
+  "medium_risk_customers": 2120,
+  "low_risk_customers": 3549,
+  "total_revenue_at_risk_12mo": 2544411.246422169,
+  "best_model": "Logistic Regression",
+  "shap_available": true
+}

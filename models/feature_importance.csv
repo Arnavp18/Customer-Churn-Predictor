@@ -1,0 +1,51 @@
+feature,importance
+MonthlyCharges,2.126138934159777
+InternetService_Fiber optic,1.3827545176892153
+InternetService_DSL,1.2030142599324785
+Contract_Two year,0.9199850878499651
+tenure,0.7643676265921924
+num_services,0.6914068659913634
+Contract_Month-to-month,0.6805536806244298
+OnlineSecurity_No internet service,0.47511778475502187
+OnlineBackup_No internet service,0.47511778475502187
+InternetService_No,0.47511778475502187
+DeviceProtection_No internet service,0.47511778475502187
+TechSupport_No internet service,0.47511778475502187
+StreamingMovies_No internet service,0.47511778475502187
+StreamingTV_No internet service,0.47511778475502187
+MultipleLines_No phone service,0.47075543663536984
+PhoneService_No,0.47075543663536984
+MultipleLines_Yes,0.4071014746093927
+StreamingMovies_Yes,0.40083914216176253
+StreamingTV_Yes,0.386674482386942
+new_customer,0.3220240107279898
+PaperlessBilling_No,0.3191023047622584
+OnlineSecurity_No,0.2876522894055175
+TechSupport_No,0.25686611881928634
+Dependents_Yes,0.25463608873380633
+MultipleLines_No,0.23172356497228128
+StreamingMovies_No,0.22109888440499104
+StreamingTV_No,0.20693422463016953
+PaymentMethod_Electronic check,0.2033292317304593
+TotalCharges,0.1974204834998937
+OnlineBackup_No,0.17713072163533095
+PhoneService_Yes,0.1753779096371076
+PaymentMethod_Mailed check,0.16942016273039473
+Partner_No,0.1690089256098552
+PaymentMethod_Credit card (automatic),0.16633931306887914
+gender_Female,0.16537588132024783
+PaymentMethod_Bank transfer (automatic),0.16294728292943322
+avg_spend,0.13656214624285665
+gender_Male,0.13000164567798178
+Partner_Yes,0.12636860138838912
+tenure_per_dollar,0.11902230341157391
+DeviceProtection_No,0.11051914581151594
+OnlineSecurity_Yes,0.10791203164877468
+TechSupport_Yes,0.07712586106252664
+DeviceProtection_Yes,0.06922111194522947
+SeniorCitizen,0.05759197499327746
+Contract_One year,0.055946119772726205
+high_monthly_charge,0.050416651039622694
+Dependents_No,0.04074143826444901
+PaperlessBilling_Yes,0.023724777763988958
+OnlineBackup_Yes,0.0026095361214230387

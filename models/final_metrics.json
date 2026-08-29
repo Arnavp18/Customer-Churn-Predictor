@@ -1,0 +1,13 @@
+{
+  "model": "Logistic Regression",
+  "params": {
+    "classifier__C": 10
+  },
+  "metrics": {
+    "accuracy": 0.7437899219304471,
+    "precision": 0.5110356536502547,
+    "recall": 0.8048128342245989,
+    "f1": 0.6251298026998962,
+    "roc_auc": 0.8458601358857114
+  }
+}
